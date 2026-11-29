@@ -3,7 +3,6 @@ Team Members:
 - Amara Latif
 - Umme-Kulsoom rajpoot 
 - Umme-khadija kamanger
-# Part 2 — Problem and Plan
 
 ## 1. Problem
 People often do not have easy access to understandable safety information about different areas. Crime information can be scattered, making it difficult for people to understand area-wise risk and take precautions.
