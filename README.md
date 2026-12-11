@@ -4,6 +4,7 @@ Team Members:
 - Umme-Kulsoom rajpoot 
 - Umme-khadija kamanger
 -Linkedin: https://lnkd.in/p/dudvdwMf
+-local host:http://localhost:5174
 ## 1. Problem
 People often do not have easy access to understandable safety information about different areas. Crime information can be scattered, making it difficult for people to understand area-wise risk and take precautions.
 
