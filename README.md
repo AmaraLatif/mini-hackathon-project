@@ -11,10 +11,16 @@ People often do not have easy access to understandable safety information about 
 SafeZone AI is an AI-powered web application that displays area-wise crime risk on an interactive map and provides safety advice for selected areas.
 
 ## 3. MVP — Main Features
-1. **Interactive Crime Map:** Display crime-related sample data across different areas of Pakistan.
-2. **Risk Heatmap:** Show Low, Medium, and High risk levels using different colours.
-3. **AI Safety Advisor:** Provide safety scores, risk summaries, precautionary tips, and emergency contacts.
-
+Interactive Crime Map: Explore different areas using an interactive Leaflet map.
+Crime Heatmap Visualization: View sample crime-risk levels using color-coded heatmaps.
+AI Safety Advisor: Get area-specific safety guidance powered by Google Gemini AI.
+Safety Score: View a transparent rule-based safety score between 0 and 100.
+Area Search: Search and explore different locations.
+Advanced Filters: Filter information by city, crime type, and risk level.
+Crime Statistics: View dashboard statistics and data insights.
+Recent Reports: Explore recent illustrative sample reports.
+Offline AI Guidance: Built-in safety recommendations when Gemini is unavailable.
+Responsive Design: Access the application on desktop, tablet, and mobile devices.
 ## 4. Tech Stack and Deployment
 - Frontend: React.js, Vite, Tailwind CSS
 - Backend: Node.js, Express.js
