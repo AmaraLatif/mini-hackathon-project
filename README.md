@@ -35,7 +35,7 @@ SafeZone AI is an AI-powered web application that displays area-wise crime risk 
 - Additional map filters and features.
 
 ## AI usage log
-Be transparent with judges: list where AI helped and what each of you reviewed or changed.
+list where AI helped and what each of you reviewed or changed.
 
 | Date | Tool | What it was used for | Reviewed / changed by |
 |---|---|---|---|
