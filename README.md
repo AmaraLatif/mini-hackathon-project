@@ -1,8 +1,8 @@
 
 Team Members:
-- Amara Latif
-- Umme-Kulsoom rajpoot 
-- Umme-khadija kamanger
+- Amara Latif(023-24-0012)
+- Umme-Kulsoom rajpoot (023-24-0025)
+- Umme-khadija kamanger(023-24-0071)
 -Linkedin: https://lnkd.in/p/dudvdwMf
 -local host:http://localhost:5174
 ## 1. Problem
